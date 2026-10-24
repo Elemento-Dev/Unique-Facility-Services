@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Reveal2 } from '../components/ui/reveal2';
 import { Check } from 'lucide-react';

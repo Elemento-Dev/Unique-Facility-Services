@@ -12,20 +12,45 @@ html {
   scroll-behavior: smooth;
 }
 body {
+  min-width: 320px;
+  font-size: 16px;
+  line-height: 1.6;
   background-color: #ffffff;
   color: #00335A;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
 }
 *, *::before, *::after {
   box-sizing: border-box;
 }
 img, video {
+  display: block;
   max-width: 100%;
   height: auto;
+}
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+button, input, textarea, select {
+  font: inherit;
 }
 .eyebrow {
   font-size: 0.6875rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
+}
+@media (max-width: 640px) {
+  .eyebrow {
+    font-size: 0.75rem;
+    letter-spacing: 0.14em;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

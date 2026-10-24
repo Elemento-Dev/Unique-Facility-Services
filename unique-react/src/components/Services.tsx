@@ -1,120 +1,126 @@
-import React from 'react';
 import { motion } from 'framer-motion';
-import { ClockIcon } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { ArrowUpRightIcon, CheckIcon } from 'lucide-react';
 
-function ExploreLink() {
-  return (
-    <a
-      href="#contact"
-      className="mt-8 inline-flex items-center rounded-full border border-navy-blue/20 px-8 py-3 text-xs uppercase tracking-[0.2em] font-bold text-navy-blue transition-colors hover:bg-navy-blue hover:text-white">
-      Placeholder Link
-    </a>
-  );
-}
+const serviceGroups = [
+  {
+    number: '01',
+    tag: 'REGULAR & FACILITY CLEANING',
+    title: 'General & Facility Cleaning',
+    image: '/aboutusback.webp',
+    imageAlt: 'Mopping a gleaming tiled floor with cleaning supplies in the background',
+    description: 'Ongoing, scheduled cleaning for commercial or residential spaces, from workplaces and facilities to family homes.',
+    inclusionNote: '',
+    highlights: [
+      'Office & workplace cleaning',
+      'Retail & showroom cleaning',
+      'Commercial, government & community facilities',
+      'Industrial & warehouse cleaning',
+      'Scheduled & contract cleaning',
+      'Regular house cleaning',
+    ],
+    services: [
+      'Common-area, amenities & staff-room cleaning',
+      'Rubbish & bin management',
+      'Kitchen & bathroom cleaning',
+      'Floor care: vacuuming, mopping, tile & grout, and scrubbing',
+    ],
+  },
+  {
+    number: '02',
+    tag: 'END OF LEASE & TURNOVER',
+    title: 'End of Lease & Property Turnover',
+    image: '/kitchen-clean.webp',
+    imageAlt: 'Spotless kitchen benchtop ready for a rental inspection',
+    description: 'One-off, deadline-driven cleans for properties changing hands. A flexible bundle for tenants, landlords, agents and builders.',
+    inclusionNote: 'Carpet, window and track, garden, gutter, or air-conditioner filter cleaning can be included when needed for inspections or handover.',
+    highlights: [
+      'Deep cleaning',
+      'Vacate / move-in / move-out cleaning',
+      'Vacant property & pre-sale cleaning',
+      'Property presentation cleaning',
+      'Builders & post-construction / final handover cleans',
+      'Rental property preparation',
+    ],
+    services: [],
+  },
+  {
+    number: '03',
+    tag: 'SPECIALIST & ADD-ONS',
+    title: 'Specialist & Add-On Services',
+    image: '/beforeafter.webp',
+    imageAlt: 'Before and after comparison of a sofa after upholstery cleaning',
+    description: 'Skill- and equipment-based services, available on their own or bundled into a regular clean or property turnover.',
+    inclusionNote: '',
+    highlights: [
+      'Carpet & upholstery',
+      'Windows & glass',
+      'Pressure washing & exterior',
+      'Garden & property maintenance',
+      'Gutter & roof-area cleaning',
+      'Air conditioning & vent cleaning',
+      'Cobwebs, high-touch & detailed cleaning',
+    ],
+    services: [],
+  },
+];
 
 export function Services() {
   return (
-    <section id="services" className="mx-auto max-w-7xl px-5 py-24 sm:px-12 lg:px-16 sm:py-32 min-h-screen flex flex-col justify-center">
-      {/* Service 1 */}
-      <div className="grid items-center gap-12 lg:gap-20 md:grid-cols-2">
-        <motion.div
+    <section id="services" className="mx-auto max-w-7xl px-5 py-20 sm:px-12 sm:py-28 lg:px-16">
+      {serviceGroups.map((service, index) => (
+        <motion.article
+          key={service.number}
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.4 }}
+          viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.5 }}
-          className="relative mx-auto w-full max-w-lg">
-          
+          className="grid items-center gap-8 border-t border-navy-blue/12 py-12 sm:py-16 md:grid-cols-2 md:gap-14 lg:gap-20"
+        >
           <img
-            src="https://placehold.co/600x800/png?text=Placeholder+Image"
-            alt="Placeholder image"
-            className="aspect-[4/5] w-full rounded-[2.5rem] object-cover shadow-2xl" />
-          
-          <div className="absolute -right-2 top-8 rounded-2xl bg-white/95 px-4 py-3 shadow-xl backdrop-blur sm:-right-8 sm:px-6 sm:py-4">
-            <p className="text-xl font-light text-navy-blue sm:text-2xl">0X</p>
-            <p className="eyebrow mt-1 text-navy-blue/60 font-medium text-[10px] sm:text-xs">Placeholder Text</p>
+            src={service.image}
+            alt={service.imageAlt}
+            loading="lazy"
+            className={`aspect-[5/4] w-full rounded-2xl object-cover ${index % 2 === 1 ? 'md:order-2' : ''}`}
+          />
+
+          <div className={index % 2 === 1 ? 'md:order-1' : ''}>
+            <div className="flex items-center gap-4">
+              <span className="font-display text-3xl italic text-primary-green">{service.number}</span>
+              <p className="eyebrow text-xs font-semibold text-navy-blue/55">{service.tag}</p>
+            </div>
+            <h2 className="mt-4 text-3xl leading-tight text-navy-blue sm:text-4xl">
+              {service.title}
+            </h2>
+            <p className="mt-4 text-sm leading-relaxed text-navy-blue/70 sm:text-base">
+              {service.description}
+            </p>
+
+            <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+              {service.highlights.map((highlight) => (
+                <li key={highlight} className="flex items-start gap-3 text-sm leading-relaxed text-navy-blue/85">
+                  <CheckIcon className="mt-0.5 h-4 w-4 shrink-0 text-primary-green" aria-hidden="true" />
+                  <span>{highlight}</span>
+                </li>
+              ))}
+            </ul>
+
+            {service.inclusionNote && (
+              <p className="mt-5 border-l-2 border-primary-green/50 pl-4 text-xs leading-relaxed text-navy-blue/60">
+                {service.inclusionNote}
+              </p>
+            )}
+
+            <Link
+              to="/contact"
+              className="mt-6 inline-flex min-h-[44px] items-center gap-2 border-b border-primary-green pb-1 pt-3 text-sm font-semibold text-navy-blue transition-colors hover:text-primary-green"
+            >
+              Get a Quote
+              <ArrowUpRightIcon className="h-4 w-4" aria-hidden="true" />
+            </Link>
           </div>
-        </motion.div>
-
-        <div className="md:pl-10">
-          <p className="eyebrow flex items-center gap-2 text-navy-blue/50 uppercase tracking-widest text-sm font-semibold">
-            Placeholder Tag
-          </p>
-          <h2 className="mt-5 text-4xl text-navy-blue lg:text-5xl xl:text-6xl tracking-tight leading-[1.1]">
-            <span className="font-extralight">Placeholder </span>
-            <span className="font-display italic font-bold">Heading 1.</span>
-          </h2>
-          <p className="mt-6 max-w-md text-base leading-relaxed text-navy-blue/70">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
-          </p>
-
-          <ul className="mt-8 space-y-4">
-            {[
-              'Lorem ipsum dolor sit amet consectetur',
-              'Adipiscing elit sed do eiusmod tempor',
-              'Incididunt ut labore et dolore magna aliqua',
-              'Ut enim ad minim veniam quis nostrud'
-            ].map((feature, idx) => (
-              <li key={idx} className="flex items-start gap-3 text-sm text-navy-blue/80">
-
-                <span>{feature}</span>
-              </li>
-            ))}
-          </ul>
-
-          <ExploreLink />
-        </div>
-      </div>
-
-      {/* Service 2 */}
-      <div className="mt-32 lg:mt-48 grid items-center gap-12 lg:gap-20 md:grid-cols-2">
-        <div className="md:order-1 md:pr-10">
-          <p className="eyebrow flex items-center gap-2 text-navy-blue/50 uppercase tracking-widest text-sm font-semibold">
-            <ClockIcon className="h-4 w-4" aria-hidden="true" />
-            Placeholder Tag
-          </p>
-          <h2 className="mt-5 text-4xl text-navy-blue lg:text-5xl xl:text-6xl tracking-tight leading-[1.1]">
-            <span className="font-extralight">Placeholder </span>
-            <span className="font-display italic font-bold">Heading 2.</span>
-          </h2>
-          <p className="mt-6 max-w-md text-base leading-relaxed text-navy-blue/70">
-            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.
-          </p>
-          
-          <ul className="mt-8 space-y-4">
-            {[
-              'Lorem ipsum dolor sit amet consectetur',
-              'Adipiscing elit sed do eiusmod tempor',
-              'Incididunt ut labore et dolore magna aliqua',
-              'Ut enim ad minim veniam quis nostrud'
-            ].map((feature, idx) => (
-              <li key={idx} className="flex items-start gap-3 text-sm text-navy-blue/80">
-
-                <span>{feature}</span>
-              </li>
-            ))}
-          </ul>
-
-          <ExploreLink />
-        </div>
-
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.4 }}
-          transition={{ duration: 0.5 }}
-          className="relative mx-auto w-full max-w-lg md:order-2">
-          
-          <img
-            src="https://placehold.co/600x600/png?text=Placeholder+Image"
-            alt="Placeholder image"
-            className="aspect-square w-full rounded-[2.5rem] object-cover shadow-2xl" />
-          
-          <div className="absolute -left-4 -top-8 rounded-2xl bg-white/95 px-6 py-4 shadow-xl backdrop-blur sm:-left-8">
-            <p className="text-2xl font-light text-navy-blue">00/0</p>
-            <p className="eyebrow mt-1 text-navy-blue/60 font-medium">Placeholder Text</p>
-          </div>
-        </motion.div>
-      </div>
+        </motion.article>
+      ))}
     </section>
   );
 }

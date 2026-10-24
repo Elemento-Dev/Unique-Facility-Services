@@ -1,27 +1,52 @@
-import React, { useRef, useEffect } from 'react';
+import { useRef, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { CardStack, CardStackItem } from './ui/card-stack';
 
 const items: CardStackItem[] = [
-  {
-    id: 1,
-    title: "Placeholder Title 1",
-    description: "Placeholder description text for the first card.",
-    imageSrc: "https://placehold.co/520x320/png?text=Placeholder+1",
-  },
-  {
-    id: 2,
-    title: "Placeholder Title 2",
-    description: "Placeholder description text for the second card.",
-    imageSrc: "https://placehold.co/520x320/png?text=Placeholder+2",
-  },
-  {
-    id: 3,
-    title: "Placeholder Title 3",
-    description: "Placeholder description text for the third card.",
-    imageSrc: "https://placehold.co/520x320/png?text=Placeholder+3",
-  },
+  // {
+  //   id: 1,
+  //   title: "Placeholder Title 1",
+  //   description: "Placeholder description text for the first card.",
+  //   imageSrc: "https://placehold.co/520x320/png?text=Placeholder+1",
+  // },
+  // {
+  //   id: 2,
+  //   title: "Placeholder Title 2",
+  //   description: "Placeholder description text for the second card.",
+  //   imageSrc: "https://placehold.co/520x320/png?text=Placeholder+2",
+  // },
+  // {
+  //   id: 3,
+  //   title: "Placeholder Title 3",
+  //   description: "Placeholder description text for the third card.",
+  //   imageSrc: "https://placehold.co/520x320/png?text=Placeholder+3",
+  // },
 ];
+
+function drawCoverImage(
+  ctx: CanvasRenderingContext2D,
+  image: HTMLImageElement,
+  width: number,
+  height: number,
+) {
+  const scale = Math.max(width / image.naturalWidth, height / image.naturalHeight);
+  const sourceWidth = width / scale;
+  const sourceHeight = height / scale;
+  const sourceX = (image.naturalWidth - sourceWidth) / 2;
+  const sourceY = (image.naturalHeight - sourceHeight) / 2;
+
+  ctx.drawImage(
+    image,
+    sourceX,
+    sourceY,
+    sourceWidth,
+    sourceHeight,
+    0,
+    0,
+    width,
+    height,
+  );
+}
 
 export function Hero() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -39,8 +64,8 @@ export function Hero() {
     // Load both images
     const img1 = new Image();
     const img2 = new Image();
-    img1.src = '/2.png';
-    img2.src = '/1.png';
+    img1.src = '/2.webp';
+    img2.src = '/1.webp';
     let loadedCount = 0;
     img1.onload = () => { loadedCount++; };
     img2.onload = () => { loadedCount++; };
@@ -80,7 +105,7 @@ export function Hero() {
 
       // ── Draw img1 (base) ──────────────────────────────────────────────────
       ctx.clearRect(0, 0, w, h);
-      ctx.drawImage(img1, 0, 0, w, h);
+      drawCoverImage(ctx, img1, w, h);
 
       // Subtle dark overlay
       ctx.fillStyle = 'rgba(0,0,0,0.28)';
@@ -120,7 +145,7 @@ export function Hero() {
 
       // Fade img2 in quickly once ripple starts
       ctx.globalAlpha = Math.min(p * 3, 1);
-      ctx.drawImage(img2, 0, 0, w, h);
+      drawCoverImage(ctx, img2, w, h);
       // Overlay on img2 too
       ctx.globalAlpha = 0.28 * Math.min(p * 3, 1);
       ctx.fillStyle = '#000';
@@ -182,18 +207,19 @@ export function Hero() {
             transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1], delay: 0.2 }}
             className="w-full max-w-xl text-left pointer-events-auto shrink-0 z-10">
             <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl md:text-6xl lg:text-[5rem] leading-[1.05]">
-              Pure. Simple.
-              <br />
               Spotless.
+              <br />
+              Every Space. 
+              <br />
+              Every Time.
             </h1>
             <p className="mt-4 max-w-lg text-base text-white/85 sm:text-lg sm:mt-6">
-              Experience the luxury of a perfectly clean home. We
-              handle the mess, so you can reclaim your time.
+              From end of lease to everyday business, we deliver a spotless clean every time. Reliable, thorough, and guaranteed.
             </p>
             <a
-              href="#services"
+              href="/contact"
               className="mt-7 inline-block rounded-full bg-white px-7 py-3.5 text-sm font-bold uppercase tracking-[0.15em] text-black transition-transform hover:scale-105 active:scale-95 sm:mt-10 sm:px-8 sm:py-4">
-              Book Your Clean
+              Get a Free Quotation
             </a>
           </motion.div>
 

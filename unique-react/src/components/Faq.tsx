@@ -3,20 +3,26 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { PlusIcon } from 'lucide-react';
 import { faqs } from '../data/site';
 
-export function Faq() {
+type FaqProps = {
+  title?: React.ReactNode;
+  description?: string;
+  items?: typeof faqs;
+};
+
+export function Faq({
+  title = <>Placeholder <span className="font-display italic">Heading?</span></>,
+  description = 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod.',
+  items = faqs,
+}: FaqProps) {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
     <section className="mx-auto max-w-5xl px-5 pb-32 sm:px-12 lg:px-16">
-      <h2 className="text-center text-3xl font-extralight text-navy-blue sm:text-4xl">
-        Placeholder <span className="font-display italic">Heading?</span>
-      </h2>
-      <p className="mx-auto mt-3 max-w-sm text-center text-sm text-navy-blue/55">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod.
-      </p>
+      <h2 className="text-center text-3xl font-extralight text-navy-blue sm:text-4xl">{title}</h2>
+      <p className="mx-auto mt-3 max-w-sm text-center text-sm text-navy-blue/55">{description}</p>
 
       <div className="mt-10 space-y-3">
-        {faqs.map((faq, i) => {
+        {items.map((faq, i) => {
           const isOpen = open === i;
           return (
             <div key={faq.question} className="rounded-2xl bg-white">

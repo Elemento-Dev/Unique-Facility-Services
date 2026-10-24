@@ -1,20 +1,22 @@
-import React from 'react';
 import { motion } from 'framer-motion';
-import { StarIcon } from 'lucide-react'; // Placeholder if needed, else we can remove the line. Let's just remove the import `{ CheckIcon }` and leave `import { ... }` empty or remove line.
 import { stats } from '../data/site';
 
 const bullets = [
   {
-    title: 'Placeholder Item 1',
-    body: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.'
+    title: 'END OF LEASE EXPERTS',
+    body: 'Our bond back guaranteed cleans cover every detail agents look for, so you can hand back the keys with confidence.'
   },
   {
-    title: 'Placeholder Item 2',
-    body: 'Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.'
+    title: 'COMMERCIAL READY',
+    body: 'Flexible, scheduled cleaning for offices, retail spaces, and facilities, tailored to your business hours and needs.'
   },
   {
-    title: 'Placeholder Item 3',
-    body: 'Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.'
+    title: 'RELIABLE AND THOROUGH',
+    body: 'We show up on time, work to a detailed checklist, and don’t leave until the job is done right.'
+  },
+  {
+    title: 'LOCAL PROPERTY PARTNERS',
+    body: 'We’re proud to work alongside a local real estate agency, delivering inspection-ready results for their properties.'
   }
 ];
 
@@ -27,12 +29,12 @@ export function MintFeature() {
           animate={{ x: ["0%", "-50%"] }}
           transition={{ repeat: Infinity, ease: "linear", duration: 5 }}
         >
-          <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="h-12 w-1/2 sm:h-20 lg:h-28 shrink-0">
+          <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="-mr-px h-12 w-1/2 sm:h-20 lg:h-28 shrink-0">
             <path
               d="M0 80V32c240-40 480 24 720 24s480-64 720-24v48z"
               fill="currentColor" />
           </svg>
-          <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="h-12 w-1/2 sm:h-20 lg:h-28 shrink-0">
+          <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="-mr-px h-12 w-1/2 sm:h-20 lg:h-28 shrink-0">
             <path
               d="M0 80V32c240-40 480 24 720 24s480-64 720-24v48z"
               fill="currentColor" />
@@ -54,7 +56,6 @@ export function MintFeature() {
               
               <dd className="text-5xl font-extralight text-navy-blue sm:text-7xl">
                 {stat.value}
-                {stat.suffix && <span className="align-super text-3xl font-light">{stat.suffix}</span>}
               </dd>
               <dt className="eyebrow mt-4 text-navy-blue/70 font-semibold tracking-widest uppercase text-sm">{stat.label}</dt>
             </motion.div>
@@ -64,15 +65,15 @@ export function MintFeature() {
         <div className="mt-20 lg:mt-24 grid items-center gap-16 lg:gap-24 md:grid-cols-2">
           <div className="md:pr-8 lg:pr-12">
             <p className="eyebrow flex items-center gap-2 text-navy-blue/50 uppercase tracking-widest text-sm font-semibold">
-              Placeholder Tag
+              WHY CHOOSE US
             </p>
             <h2 className="mt-5 max-w-xl text-4xl font-extralight leading-tight text-navy-blue sm:text-5xl lg:text-6xl tracking-tight">
-              Placeholder
+              Cleaning You Can
               <br />
-              <span className="font-display italic font-bold">Heading.</span>
+              <span className="font-display italic font-bold">Trust.</span>
             </h2>
             <p className="mt-6 max-w-lg text-base leading-relaxed text-navy-blue/70">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+              At Unique Facility Solutions, we specialise in end of lease and commercial cleaning across Adelaide. We take the stress out of cleaning with reliable service, close attention to detail, and results that stand up to inspection.
             </p>
 
             <ul className="mt-10 space-y-6">
@@ -100,8 +101,9 @@ export function MintFeature() {
             className="w-full relative mx-auto max-w-lg"
           >
             <img
-              src="https://placehold.co/600x800/png?text=Placeholder+Image"
-              alt="Placeholder image"
+              src="/kitchen-before-after.webp"
+              alt="Kitchen benchtop before and after a clean: crumbs and spills on the left, spotless on the right"
+              loading="lazy"
               className="aspect-[4/5] w-full rounded-[2.5rem] object-cover shadow-2xl" />
           </motion.div>
         </div>
@@ -113,12 +115,12 @@ export function MintFeature() {
           animate={{ x: ["0%", "-50%"] }}
           transition={{ repeat: Infinity, ease: "linear", duration: 5 }}
         >
-          <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="h-12 w-1/2 sm:h-20 lg:h-28 shrink-0">
+          <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="-mr-px h-12 w-1/2 sm:h-20 lg:h-28 shrink-0">
             <path
               d="M0 80V32c240-40 480 24 720 24s480-64 720-24v48z"
               fill="currentColor" />
           </svg>
-          <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="h-12 w-1/2 sm:h-20 lg:h-28 shrink-0">
+          <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="-mr-px h-12 w-1/2 sm:h-20 lg:h-28 shrink-0">
             <path
               d="M0 80V32c240-40 480 24 720 24s480-64 720-24v48z"
               fill="currentColor" />

@@ -1,14 +1,13 @@
 export const navLinks = [
-  { label: 'Home', href: '#home' },
-  { label: 'About', href: '#about' },
-  { label: 'Gallery', href: '#gallery' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Home', href: '/' },
+  { label: 'About Us', href: '/about' },
+  { label: 'Contact Us', href: '/contact' },
 ];
 
 export const stats = [
-  { value: '00', label: 'Placeholder Stat 1' },
-  { value: '00', label: 'Placeholder Stat 2' },
-  { value: '00', suffix: '%', label: 'Placeholder Stat 3' },
+  { value: '24', label: 'HOUR QUOTE RESPONSE' },
+  { value: '7', label: 'DAYS A WEEK AVAILABILITY' },
+  { value: '100%', label: 'BOND BACK GUARANTEE' },
 ];
 
 export const testimonials = [
@@ -43,43 +42,38 @@ export const testimonials = [
 
 export const faqs = [
   {
-    question: 'Placeholder Question 1?',
-    answer:
-      'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
+    question: 'What areas do you service?',
+    answer: 'We provide end of lease and commercial cleaning across Adelaide and surrounding suburbs. Contact us to confirm we cover your area.',
   },
   {
-    question: 'Placeholder Question 2?',
-    answer:
-      'Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.'
+    question: 'Do you guarantee bond back on end of lease cleans?',
+    answer: "Yes, our end of lease cleaning is backed by a bond-back guarantee. If your agent isn't satisfied, we'll return to fix it at no extra cost.",
   },
   {
-    question: 'Placeholder Question 3?',
-    answer:
-      'Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.'
+    question: 'How much does a cleaning service cost?',
+    answer: 'Pricing depends on property size, condition, and the services required. Contact us for a free, no-obligation quote.',
   },
   {
-    question: 'Placeholder Question 4?',
-    answer:
-      'Donec consectetuer ligula vulputate sem tristique cursus. Nam nulla quam, gravida non, commodo a, sodales sit amet, nisi.'
+    question: 'Are you insured?',
+    answer: 'Yes, Unique Facility Solutions is fully insured for your peace of mind.',
   },
   {
-    question: 'Placeholder Question 5?',
-    answer:
-      'Pellentesque fermentum dolor. Aliquam quam lectus, facilisis auctor, ultrices ut, elementum vulputate, nunc.'
-  }
+    question: 'How do I book a clean?',
+    answer: "Simply fill out our contact form or call us directly, and we'll arrange a time that suits you.",
+  },
 ];
 
 export const footerColumns = [
   {
-    title: 'Placeholder Column 1',
-    links: ['Link 1', 'Link 2', 'Link 3', 'Link 4', 'Link 5']
+    title: 'Quick Links',
+    links: ['Home', 'About Us', 'Contact Us']
   },
   {
-    title: 'Placeholder Column 2',
-    links: ['Link 1', 'Link 2', 'Link 3', 'Link 4', 'Link 5']
+    title: 'Why Choose Us',
+    links: ['Bond Back Guarantee', 'Guaranteed Quality', 'Reliable and Trustworthy', '5-Star Service']
   },
-  {
-    title: 'Placeholder Column 3',
-    links: ['Link 1', 'Link 2', 'Link 3', 'Link 4']
-  }
+  // {
+  //   title: 'Placeholder Column 3',
+  //   links: ['Link 1', 'Link 2', 'Link 3', 'Link 4']
+  // }
 ];
