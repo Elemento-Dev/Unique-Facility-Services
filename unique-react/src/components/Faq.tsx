@@ -25,7 +25,7 @@ export function Faq({
         {items.map((faq, i) => {
           const isOpen = open === i;
           return (
-            <div key={faq.question} className="rounded-2xl bg-white">
+            <div key={faq.question} className="rounded-2xl border border-navy-blue/10 bg-white">
               <button
                 type="button"
                 onClick={() => setOpen(isOpen ? null : i)}

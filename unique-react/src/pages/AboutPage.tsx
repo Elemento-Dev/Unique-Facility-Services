@@ -115,18 +115,14 @@ export function AboutPage() {
       {/* Mission & Values */}
       <section className="bg-light-mint relative">
         <div className="absolute -top-px left-0 w-full overflow-hidden rotate-180 text-white" aria-hidden="true">
-          <motion.div
-            className="flex w-[200%]"
-            animate={{ x: ["0%", "-50%"] }}
-            transition={{ repeat: Infinity, ease: "linear", duration: 5 }}
-          >
+          <div className="flex w-[200%] animate-wave">
             <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="-mr-px h-12 w-1/2 sm:h-20 lg:h-28 shrink-0">
               <path d="M0 80V32c240-40 480 24 720 24s480-64 720-24v48z" fill="currentColor" />
             </svg>
             <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="-mr-px h-12 w-1/2 sm:h-20 lg:h-28 shrink-0">
               <path d="M0 80V32c240-40 480 24 720 24s480-64 720-24v48z" fill="currentColor" />
             </svg>
-          </motion.div>
+          </div>
         </div>
 
         <div className="mx-auto max-w-7xl px-4 py-20 sm:px-12 lg:px-16 sm:py-32">
@@ -168,18 +164,14 @@ export function AboutPage() {
         </div>
 
         <div className="absolute -bottom-px left-0 w-full overflow-hidden text-white" aria-hidden="true">
-          <motion.div
-            className="flex w-[200%]"
-            animate={{ x: ["0%", "-50%"] }}
-            transition={{ repeat: Infinity, ease: "linear", duration: 5 }}
-          >
+          <div className="flex w-[200%] animate-wave">
             <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="-mr-px h-12 w-1/2 sm:h-20 lg:h-28 shrink-0">
               <path d="M0 80V32c240-40 480 24 720 24s480-64 720-24v48z" fill="currentColor" />
             </svg>
             <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="-mr-px h-12 w-1/2 sm:h-20 lg:h-28 shrink-0">
               <path d="M0 80V32c240-40 480 24 720 24s480-64 720-24v48z" fill="currentColor" />
             </svg>
-          </motion.div>
+          </div>
         </div>
       </section>
 

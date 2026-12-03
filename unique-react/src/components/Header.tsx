@@ -26,7 +26,8 @@ export function Header() {
   // Close mobile menu on route change
   useEffect(() => {
     setOpen(false);
-    window.scrollTo(0, 0);
+    // Jump straight to the top; html has scroll-behavior: smooth, which would otherwise animate through the old page
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' as ScrollBehavior });
   }, [location.pathname]);
 
   // Home starts in brand blue, then switches to the solid white bar
@@ -43,9 +44,9 @@ export function Header() {
   return (
     <header className={`fixed top-0 left-0 right-0 z-40 w-full transition-all duration-300 ${
       isTopHome
-        ? 'border-b border-white/10 bg-navy-blue/95 backdrop-blur shadow-lg shadow-navy-blue/10'
+        ? 'border-b border-white/10 bg-navy-blue shadow-lg shadow-navy-blue/10'
         : showSolid
-          ? 'border-b border-black/10 bg-white/90 backdrop-blur'
+          ? 'border-b border-black/10 bg-white'
           : 'border-b border-white/10 bg-transparent'
     }`}>
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-8 sm:py-4">
@@ -64,7 +65,7 @@ export function Header() {
                 <li key={link.label}>
                   <Link
                     to={link.href}
-                    className={`relative group inline-flex items-center px-4 py-2 rounded-full text-[11px] uppercase tracking-[0.2em] font-semibold transition-all duration-300 ${
+                    className={`relative group inline-flex items-center px-4 py-2 rounded-full text-2xs uppercase tracking-[0.2em] font-semibold transition-all duration-300 ${
                       active
                         ? isTopHome
                           ? 'bg-white text-navy-blue shadow-md shadow-white/20'
@@ -74,7 +75,7 @@ export function Header() {
                         : isTopHome
                           ? 'text-white/75 hover:text-white hover:bg-white/10'
                           : showSolid
-                            ? 'text-navy-blue/60 hover:text-navy-blue hover:bg-navy-blue/6'
+                            ? 'text-navy-blue/60 hover:text-navy-blue hover:bg-navy-blue/[0.06]'
                             : 'text-white/70 hover:text-white hover:bg-white/10'
                     }`}
                   >

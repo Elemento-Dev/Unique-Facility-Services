@@ -56,7 +56,7 @@ export function Footer() {
           </p>
           <Link
             to="/contact"
-            className="mt-5 inline-flex rounded-full bg-navy-blue px-5 py-3 text-[11px] font-semibold uppercase tracking-[0.16em] text-white transition-colors hover:bg-primary-green"
+            className="mt-5 inline-flex rounded-full bg-navy-blue px-5 py-3 text-2xs font-semibold uppercase tracking-[0.16em] text-white transition-colors hover:bg-primary-green"
           >
             Request a Quote
           </Link>
@@ -64,7 +64,7 @@ export function Footer() {
       </div>
 
       <div className="mx-auto max-w-7xl border-t border-navy-blue/10 px-5 py-6 sm:px-12 lg:px-16">
-        <p className="text-[11px] uppercase tracking-[0.18em] text-navy-blue/60">
+        <p className="text-2xs uppercase tracking-[0.18em] text-navy-blue/60">
           © {new Date().getFullYear()} Unique Facility Solutions. All rights reserved.
         </p>
       </div>

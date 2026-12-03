@@ -37,18 +37,18 @@ export function HomePage() {
               Clean done <span className="font-display italic font-bold">right.</span>
             </h1>
 
-            <p className="mx-auto mt-5 max-w-2xl text-wrap-balance text-base leading-relaxed text-white/95 drop-shadow-[0_2px_8px_rgba(0,0,0,0.55)] sm:text-lg">
+            <p className="mx-auto mt-5 max-w-2xl text-balance text-base leading-relaxed text-white/95 drop-shadow-[0_2px_8px_rgba(0,0,0,0.55)] sm:text-lg">
               End of lease and commercial cleaning across Adelaide. Detailed, inspection‑ready results from a reliable local team.
             </p>
 
             <div className="mt-6 flex flex-col items-center justify-center gap-3 pb-1">
               <Link
                 to="/contact"
-                className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-white px-7 py-3.5 text-xs font-bold uppercase tracking-[0.22em] text-navy-blue transition-colors hover:bg-primary-green sm:text-[11px]"
+                className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-white px-7 py-3.5 text-xs font-bold uppercase tracking-[0.22em] text-navy-blue transition-colors hover:bg-primary-green sm:text-2xs"
               >
                 Get a free quote
               </Link>
-              <p className="text-[15px] font-medium text-white/95 sm:text-[15px] md:text-[16px]">
+              <p className="text-[15px] font-medium text-white/95 md:text-base">
                 Bond back guaranteed · Free, no-obligation quotes · Servicing Adelaide
               </p>
             </div>

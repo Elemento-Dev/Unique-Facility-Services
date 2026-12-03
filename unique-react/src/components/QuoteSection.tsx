@@ -69,7 +69,7 @@ export function QuoteSection() {
                 <button
                 type="submit"
                 disabled={status === 'loading'}
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-navy-blue px-7 py-3 text-[11px] uppercase tracking-[0.2em] text-white transition-colors hover:bg-navy-blue/85 disabled:opacity-60">
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-navy-blue px-7 py-3 text-2xs uppercase tracking-[0.2em] text-white transition-colors hover:bg-navy-blue/85 disabled:opacity-60">
                 
                   {status === 'loading' &&
                 <Loader2Icon className="h-3.5 w-3.5 animate-spin" aria-hidden="true" />

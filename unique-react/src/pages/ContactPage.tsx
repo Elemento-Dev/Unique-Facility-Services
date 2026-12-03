@@ -140,7 +140,7 @@ export function ContactPage() {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.55, delay: idx * 0.12 }}
               whileHover={{ y: -6, transition: { duration: 0.25 } }}
-              className="group relative rounded-[2rem] bg-white p-5 shadow-xl shadow-navy-blue/8 border border-navy-blue/6 overflow-hidden cursor-default sm:p-8"
+              className="group relative rounded-[2rem] bg-white p-5 shadow-xl shadow-navy-blue/[0.08] border border-navy-blue/[0.06] overflow-hidden cursor-default sm:p-8"
             >
               {/* Subtle gradient accent top-right */}
               <div className="absolute -top-8 -right-8 h-32 w-32 rounded-full bg-gradient-to-br from-primary-green/20 to-light-mint/60 blur-2xl transition-all duration-500 group-hover:scale-150 group-hover:opacity-80" />
@@ -151,7 +151,7 @@ export function ContactPage() {
               </div>
 
               {/* Label */}
-              <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-navy-blue/40 mb-2">
+              <p className="text-3xs font-bold uppercase tracking-[0.22em] text-navy-blue/40 mb-2">
                 {item.title}
               </p>
 
@@ -333,7 +333,7 @@ export function ContactPage() {
                 <button
                   type="submit"
                   disabled={status === "loading"}
-                  className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-navy-blue px-8 py-4 text-[11px] uppercase tracking-[0.2em] font-bold text-white transition-colors hover:bg-navy-blue/85 disabled:opacity-60 sm:w-auto sm:px-10 sm:text-xs"
+                  className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-navy-blue px-8 py-4 text-2xs uppercase tracking-[0.2em] font-bold text-white transition-colors hover:bg-navy-blue/85 disabled:opacity-60 sm:w-auto sm:px-10 sm:text-xs"
                 >
                   {status === "loading" && (
                     <Loader2Icon className="h-4 w-4 animate-spin" aria-hidden="true" />
@@ -352,7 +352,7 @@ export function ContactPage() {
             transition={{ duration: 0.6 }}
             className="flex items-center"
           >
-            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[2rem] bg-light-mint shadow-xl shadow-navy-blue/8 md:aspect-square">
+            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[2rem] bg-light-mint shadow-xl shadow-navy-blue/[0.08] md:aspect-square">
               <iframe
                 title="Map of our Adelaide service area"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d449388.1617145062!2d138.2808307293059!3d-34.99975698513584!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ab735c7c526b33f%3A0x4033654628ec640!2sAdelaide%20SA!5e1!3m2!1sen!2sau!4v1791641711471!5m2!1sen!2sau"

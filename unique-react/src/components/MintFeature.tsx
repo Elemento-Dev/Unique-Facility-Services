@@ -24,11 +24,7 @@ export function MintFeature() {
   return (
     <section id="about" className="relative bg-light-mint min-h-screen flex flex-col justify-center">
       <div className="absolute -top-px left-0 w-full overflow-hidden rotate-180 text-white" aria-hidden="true">
-        <motion.div 
-          className="flex w-[200%]"
-          animate={{ x: ["0%", "-50%"] }}
-          transition={{ repeat: Infinity, ease: "linear", duration: 5 }}
-        >
+        <div className="flex w-[200%] animate-wave">
           <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="-mr-px h-12 w-1/2 sm:h-20 lg:h-28 shrink-0">
             <path
               d="M0 80V32c240-40 480 24 720 24s480-64 720-24v48z"
@@ -39,7 +35,7 @@ export function MintFeature() {
               d="M0 80V32c240-40 480 24 720 24s480-64 720-24v48z"
               fill="currentColor" />
           </svg>
-        </motion.div>
+        </div>
       </div>
 
       <div className="mx-auto w-full max-w-7xl px-5 pb-24 pt-32 sm:px-12 lg:px-16 sm:pb-32 sm:pt-40">
@@ -110,11 +106,7 @@ export function MintFeature() {
       </div>
 
       <div className="absolute -bottom-px left-0 w-full overflow-hidden text-white" aria-hidden="true">
-        <motion.div 
-          className="flex w-[200%]"
-          animate={{ x: ["0%", "-50%"] }}
-          transition={{ repeat: Infinity, ease: "linear", duration: 5 }}
-        >
+        <div className="flex w-[200%] animate-wave">
           <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="-mr-px h-12 w-1/2 sm:h-20 lg:h-28 shrink-0">
             <path
               d="M0 80V32c240-40 480 24 720 24s480-64 720-24v48z"
@@ -125,7 +117,7 @@ export function MintFeature() {
               d="M0 80V32c240-40 480 24 720 24s480-64 720-24v48z"
               fill="currentColor" />
           </svg>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

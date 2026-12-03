@@ -75,7 +75,7 @@ export function Services() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.5 }}
-          className="grid items-center gap-8 border-t border-navy-blue/12 py-12 sm:py-16 md:grid-cols-2 md:gap-14 lg:gap-20"
+          className="grid items-center gap-8 border-t border-navy-blue/[0.12] py-12 sm:py-16 md:grid-cols-2 md:gap-14 lg:gap-20"
         >
           <img
             src={service.image}

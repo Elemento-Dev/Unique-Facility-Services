@@ -63,8 +63,8 @@ export function Testimonials() {
                 “{item.quote}”
               </blockquote>
               <figcaption className="mt-6 border-t border-navy-blue/10 pt-4">
-                <p className="text-[11px] uppercase tracking-[0.2em] text-navy-blue">{item.name}</p>
-                <p className="mt-1 text-[11px] uppercase tracking-[0.16em] text-navy-blue/45">
+                <p className="text-2xs uppercase tracking-[0.2em] text-navy-blue">{item.name}</p>
+                <p className="mt-1 text-2xs uppercase tracking-[0.16em] text-navy-blue/45">
                   {item.role}
                 </p>
               </figcaption>
