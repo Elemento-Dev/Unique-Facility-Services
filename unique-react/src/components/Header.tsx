@@ -65,7 +65,7 @@ export function Header() {
                 <li key={link.label}>
                   <Link
                     to={link.href}
-                    className={`relative group inline-flex items-center px-4 py-2 rounded-full text-2xs uppercase tracking-[0.2em] font-semibold transition-all duration-300 ${
+                    className={`relative group inline-flex items-center px-4 py-2 rounded-full text-xs sm:text-2xs uppercase tracking-[0.2em] font-semibold transition-all duration-300 ${
                       active
                         ? isTopHome
                           ? 'bg-white text-navy-blue shadow-md shadow-white/20'

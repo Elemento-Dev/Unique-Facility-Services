@@ -17,13 +17,13 @@ export function NotFoundPage() {
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <Link
             to="/"
-            className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-navy-blue px-7 py-3.5 text-2xs font-bold uppercase tracking-[0.2em] text-white transition-colors hover:bg-navy-blue/85"
+            className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-navy-blue px-7 py-3.5 text-xs sm:text-2xs font-bold uppercase tracking-[0.2em] text-white transition-colors hover:bg-navy-blue/85"
           >
             Back to Home
           </Link>
           <Link
             to="/contact"
-            className="inline-flex min-h-[48px] items-center justify-center rounded-full border border-navy-blue/20 px-7 py-3.5 text-2xs font-bold uppercase tracking-[0.2em] text-navy-blue transition-colors hover:bg-white"
+            className="inline-flex min-h-[48px] items-center justify-center rounded-full border border-navy-blue/20 px-7 py-3.5 text-xs sm:text-2xs font-bold uppercase tracking-[0.2em] text-navy-blue transition-colors hover:bg-white"
           >
             Contact Us
           </Link>

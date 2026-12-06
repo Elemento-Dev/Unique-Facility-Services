@@ -151,7 +151,7 @@ export function ContactPage() {
               </div>
 
               {/* Label */}
-              <p className="text-3xs font-bold uppercase tracking-[0.22em] text-navy-blue/40 mb-2">
+              <p className="text-xs sm:text-3xs font-bold uppercase tracking-[0.22em] text-navy-blue/40 mb-2">
                 {item.title}
               </p>
 
@@ -159,7 +159,7 @@ export function ContactPage() {
               {item.href ? (
                 <a
                   href={item.href}
-                  className="mb-3 block break-words py-2 text-base font-semibold leading-snug text-navy-blue transition-colors duration-300 group-hover:text-primary-green sm:text-lg"
+                  className="mb-2 block break-words py-3 text-base font-semibold leading-snug text-navy-blue transition-colors duration-300 group-hover:text-primary-green sm:text-lg"
                 >
                   {item.value}
                 </a>
@@ -333,7 +333,7 @@ export function ContactPage() {
                 <button
                   type="submit"
                   disabled={status === "loading"}
-                  className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-navy-blue px-8 py-4 text-2xs uppercase tracking-[0.2em] font-bold text-white transition-colors hover:bg-navy-blue/85 disabled:opacity-60 sm:w-auto sm:px-10 sm:text-xs"
+                  className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-navy-blue px-8 py-4 text-xs sm:text-2xs uppercase tracking-[0.2em] font-bold text-white transition-colors hover:bg-navy-blue/85 disabled:opacity-60 sm:w-auto sm:px-10 sm:text-xs"
                 >
                   {status === "loading" && (
                     <Loader2Icon className="h-4 w-4 animate-spin" aria-hidden="true" />

@@ -25,7 +25,7 @@ export function Footer() {
         {footerColumns.map((column) => (
           <nav key={column.title} aria-label={column.title}>
             <h3 className="eyebrow text-navy-blue/45">{column.title}</h3>
-            <ul className="mt-3 space-y-1">
+            <ul className="mt-2">
               {column.links.map((link) => {
                 const to = routeMap[link];
                 return (
@@ -33,12 +33,12 @@ export function Footer() {
                     {to ? (
                       <Link
                         to={to}
-                        className="inline-block py-1.5 text-sm text-navy-blue/70 transition-colors hover:text-navy-blue"
+                        className="inline-flex min-h-[44px] items-center text-sm text-navy-blue/70 transition-colors hover:text-navy-blue"
                       >
                         {link}
                       </Link>
                     ) : (
-                      <span className="inline-block py-1.5 text-sm text-navy-blue/70">
+                      <span className="inline-flex min-h-[44px] items-center text-sm text-navy-blue/70">
                         {link}
                       </span>
                     )}
@@ -56,7 +56,7 @@ export function Footer() {
           </p>
           <Link
             to="/contact"
-            className="mt-5 inline-flex rounded-full bg-navy-blue px-5 py-3 text-2xs font-semibold uppercase tracking-[0.16em] text-white transition-colors hover:bg-primary-green"
+            className="mt-5 inline-flex min-h-[44px] items-center rounded-full bg-navy-blue px-5 py-3 text-xs sm:text-2xs font-semibold uppercase tracking-[0.16em] text-white transition-colors hover:bg-primary-green"
           >
             Request a Quote
           </Link>
@@ -64,7 +64,7 @@ export function Footer() {
       </div>
 
       <div className="mx-auto max-w-7xl border-t border-navy-blue/10 px-5 py-6 sm:px-12 lg:px-16">
-        <p className="text-2xs uppercase tracking-[0.18em] text-navy-blue/60">
+        <p className="text-xs sm:text-2xs uppercase tracking-[0.18em] text-navy-blue/60">
           © {new Date().getFullYear()} Unique Facility Solutions. All rights reserved.
         </p>
       </div>
